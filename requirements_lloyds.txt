@@ -1,0 +1,29 @@
+# ─────────────────────────────────────────────────────────────
+# Lloyds Banking Group — Customer Churn Prediction
+# Requirements File
+# ─────────────────────────────────────────────────────────────
+# Install all dependencies with:
+#   pip install -r requirements.txt
+#
+# Tested on Python 3.9, 3.10, 3.11
+# ─────────────────────────────────────────────────────────────
+
+# ── Data manipulation ─────────────────────────────────────────
+pandas>=1.5.0
+numpy>=1.23.0
+openpyxl>=3.0.10          # Excel read/write (.xlsx)
+
+# ── Machine learning ──────────────────────────────────────────
+scikit-learn>=1.1.0       # Models, metrics, preprocessing, CV
+
+# ── Visualisation ─────────────────────────────────────────────
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# ── Jupyter environment ───────────────────────────────────────
+jupyter>=1.0.0
+notebook>=6.5.0
+ipykernel>=6.0.0
+
+# ── Utilities ─────────────────────────────────────────────────
+# warnings  →  Python standard library, no install needed
